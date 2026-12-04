@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Word Exchange — buy letters, call the word</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="board.css">
+</head>
+<body>
+<div id="stage">
+  <header id="hud">
+    <div class="brand">WORD <span>EXCHANGE</span></div>
+    <div class="hud-cell"><label>ROUND</label><strong id="hud-round">–</strong></div>
+    <div class="hud-cell"><label>BANK</label><strong id="hud-bank">–</strong></div>
+    <div class="hud-cell"><label>SPENT THIS ROUND</label><strong id="hud-spent">0</strong></div>
+    <div class="hud-cell"><label>CLOCK</label><strong id="hud-clock">–</strong></div>
+  </header>
+
+  <!-- HOW TO PLAY -->
+  <section id="screen-howto" class="screen">
+    <div class="howto-card">
+      <div class="howto-title">WORD EXCHANGE</div>
+      <div class="howto-sub">A hidden word trades on an open market.<br>Buy its letters — or call it blind and take the bonus.</div>
+      <div class="rule"><span class="rule-n">1</span><p><strong>Every letter has a price, and prices MOVE.</strong> Common letters open cheap, rare ones dear — then the board ticks every few seconds. Waiting is a position: your letter can climb, or breathe out.</p></div>
+      <div class="rule"><span class="rule-n">2</span><p><strong>Buy a letter to light its tiles.</strong> Click a board row or press the key. A hit lights every tile that letter owns. A dud lights nothing — the credits are gone either way.</p></div>
+      <div class="rule"><span class="rule-n">3</span><p><strong>Solving is free — and pays.</strong> Type the word the moment you know it. The bonus is twice the price of every letter still hidden, plus the clock. A wrong call costs 15. Ten rounds, one bank: finish rich.</p></div>
+      <button id="btn-play" class="btn-live">TAKE THE FLOOR — PLAY</button>
+      <div class="howto-keys">CLICK a board row or press A–Z to buy &nbsp;·&nbsp; TYPE the word in the call box &nbsp;·&nbsp; ENTER calls it &nbsp;·&nbsp; 75 seconds a round</div>
+    </div>
+    <aside class="howto-side">
+      <div class="mini-head">THE FLOOR, MID-ROUND</div>
+      <div id="mini-floor"></div>
+      <p class="mini-note">Round 3: SUNFLOWER is a third lit for 3 credits. F and W are already climbing — the longer the floor waits, the dearer the solve gets.</p>
+    </aside>
+  </section>
+
+  <!-- PLAY -->
+  <section id="screen-play" class="screen hidden">
+    <div id="floor-main">
+      <div id="word-cat">—</div>
+      <div id="word-tiles"></div>
+      <div id="msg-line" class="msg-line"></div>
+      <div id="solve-row">
+        <input id="solve-input" type="text" autocomplete="off" spellcheck="false" placeholder="TYPE THE WORD TO CALL IT">
+        <button id="btn-solve" class="btn-live">CALL IT</button>
+        <div id="solve-pay"></div>
+      </div>
+      <div id="position"></div>
+      <div id="rules-strip">PRICES TICK EVERY FEW SECONDS · A BUY REVEALS EVERY TILE OF THAT LETTER · A DUD PAYS NOTHING BACK · WRONG CALL −15 · THE BONUS IS TWICE THE HIDDEN LETTERS' PRICE, PLUS THE CLOCK</div>
+      <div id="tape"></div>
+    </div>
+    <aside id="board-wrap">
+      <div class="board-head">THE BOARD — LIVE PRICES</div>
+      <div id="board"></div>
+    </aside>
+  </section>
+
+  <!-- END -->
+  <section id="screen-end" class="screen hidden">
+    <div class="end-card">
+      <div class="end-title">THE EXCHANGE CLOSES</div>
+      <div class="end-bank-row"><span class="end-bank-label">FINAL BANK</span><span id="end-bank">0</span><span class="end-grade-wrap">GRADE <strong id="end-grade">–</strong></span></div>
+      <div id="end-line" class="end-line"></div>
+      <div class="end-meta"><span id="end-solved">–</span><span>BEST BANK <strong id="end-best">0</strong></span><span>STARTED WITH 120</span></div>
+      <div id="end-ledger"></div>
+      <button id="btn-again" class="btn-live">BACK TO THE FLOOR</button>
+    </div>
+  </section>
+</div>
+<script src="words.js"></script>
+<script src="market.js"></script>
+<script src="state.js"></script>
+<script src="score.js"></script>
+<script src="render.js"></script>
+<script src="input.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
