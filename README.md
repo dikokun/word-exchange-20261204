@@ -1,6 +1,6 @@
 # WORD EXCHANGE
 
-A hidden word trades on an open market. Every letter A–Z has a live price — common letters open cheap, rare ones dear, and the board ticks every few seconds. Buy a letter to light every tile it owns; buy a dud and the credits are gone. Solving is always free and pays a bonus of twice the price of every letter still hidden, plus the clock. Ten rounds, one bank of 120 credits: finish rich.
+A hidden word trades on an open market. Every letter A–Z has a live price — common letters open cheap, rare ones dear, and the board ticks every few seconds. Buy a letter to light every tile it owns; buy a dud and the credits are gone. Solving is always free and pays a bonus equal to the full price of every letter still hidden, plus a slice of the clock. Ten rounds, one bank of 120 credits: finish rich.
 
 ## Entry for the make.fun bounty
 

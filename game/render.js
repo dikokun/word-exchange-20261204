@@ -100,7 +100,7 @@ WX.renderPosition = function (round) {
     '<div class="pos-block"><div class="pos-head">YOUR POSITION</div><div class="chips">' + chips + "</div></div>" +
     '<div class="pos-block"><div class="pos-head">STILL HIDDEN</div><div class="pos-big">' + hidden.length +
     (hidden.length === 1 ? " letter · worth " : " letters · worth ") + hiddenWorth + ' cr</div>' +
-    '<div class="pos-sub">Call the word and the bank pays twice that, plus the clock.</div></div>' +
+    '<div class="pos-sub">Call the word and the bank pays that in full, plus a slice of the clock.</div></div>' +
     '<div class="pos-block"><div class="pos-head">TOP MOVERS</div><div class="pos-big">' +
     (movers.length ? movers.join(" · ") : "The board is quiet.") + "</div>" +
     '<div class="pos-sub">Prices tick every few seconds. A climber rarely gets cheaper.</div></div>';

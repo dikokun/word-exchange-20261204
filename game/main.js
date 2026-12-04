@@ -128,7 +128,7 @@ WX.demoEarly = function () {
 WX.demoLate = function () {
   const run = { budget: 41, round: 8, deck: WX.POOL, solved: 6, ledger: [], over: false };
   const round = WX.demoRound("LIGHTNING", "WEATHER", { L: 1, I: 1, G: 2, T: 1, N: 1, A: 3, E: 1, S: 1, O: 1 }, 12, 11.4, { H: [7, 3], Z: [9, -1] });
-  return { run: run, round: round, ui: { message: "One letter left and it is climbing. Buy H at 7 — or call the word now for +26.", messageKind: "bad", tape: ["BOUGHT N @1 ✓", "H JUMPED +2", "H JUMPED +1"] } };
+  return { run: run, round: round, ui: { message: "One letter left and it is climbing. Buy H at 7 — or call the word now for +10.", messageKind: "bad", tape: ["BOUGHT N @1 ✓", "H JUMPED +2", "H JUMPED +1"] } };
 };
 
 WX.demoEndRun = function () {
